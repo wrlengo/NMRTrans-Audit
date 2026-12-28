@@ -8,7 +8,8 @@ metrics for the paper:
 
 > **A Reproducible Audit Protocol and Complementary Ensemble Value of Peak-Coupling Attention in NMR Structure Elucidation**
 
-- Paper PDF: [`paper/Audit_Protocol_Peak_Coupling_NMR.pdf`](paper/Audit_Protocol_Peak_Coupling_NMR.pdf)
+- Paper PDF (GitHub): [`paper/Audit_Protocol_Peak_Coupling_NMR.pdf`](paper/Audit_Protocol_Peak_Coupling_NMR.pdf)
+- Paper PDF (Hugging Face): <https://huggingface.co/wrlengo/NMRTrans-Audit/blob/main/paper/Audit_Protocol_Peak_Coupling_NMR.pdf>
 - Model checkpoints: <https://huggingface.co/wrlengo/NMRTrans-Audit>
 - Base backbone: <https://github.com/little1d/NMRTrans> (MIT License; see `LICENSE`)
 - Dataset: <https://huggingface.co/datasets/little1d/NMRTrans-Data>
