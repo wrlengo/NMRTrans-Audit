@@ -1,0 +1,47 @@
+START avgbase1 2026年 12月 29日 星期二 00:57:38 CST
+Cross-attention position bias disabled: False
+Cross-attention position bias disabled: False
+Cross-attention position bias disabled: False
+Cross-attention position bias disabled: False
+Cross-attention position bias disabled: False
+Cross-attention position bias disabled: False
+DONE 21298 time 445.2
+END avgbase1 rc=0 dur=467s 2026年 12月 29日 星期二 01:05:25 CST
+
+
+
+============ Job 1970941 Performance Details ============
+JobID: 1970941
+User: scx9kyg
+Nodes、GPU: paraai-n32-h-01-agent-241: 0
+Time Range: 2026-12-29 00:56:57 - 2026-12-29 01:05:26
+Running time: 0d0H8M29S
+GPU Util: 53.82 %
+GMem Util: 6.24 %
+GMemBW Util: 10.18 %
+Tensor Core Util: 0.14 %
+Tensor IMMA Util: N/A
+Tensor HMMA Util: N/A
+Tensor DFMA Util: N/A
+FP64 Util: 0 %
+FP32 Util: 31.58 %
+FP16 Util: 0 %
+GPCIE RX: 36.82 MB/s
+GPCIE TX: 8.58 MB/s
+GNVLINK: N/A
+GPU Power: 161.01 W
+GPU Temperature: 39.50 °C
+
+Additional Performance Data:
+--- flops performance(avg to single card) ---
+|- fp64: 0 TFlops
+|- fp32: 6 TFlops
+> |- GMEMBW/F: 27,147 B/MF
+> |- NVLINK/F: No Data
+> |- IB_TX/F: 1 B/MF
+> |- IB_RX/F: 5 B/MF
+> |- PCIE_TX/F: 1 B/MF
+> |- PCIE_RX/F: 6 B/MF
+|- fp16: 0 TFlops
+|- tensor: 0 TFlops
+=========================================================

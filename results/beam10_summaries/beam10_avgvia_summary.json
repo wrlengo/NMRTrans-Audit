@@ -1,0 +1,15 @@
+{
+  "n": 21298,
+  "decode": "beam",
+  "beam_size": 10,
+  "ckpt": "checkpoints/avg_via_e39_e99/avg.ckpt",
+  "config": "configs/new_via_shift.yaml",
+  "elapsed_s": 3131.181692123413,
+  "valid_ratio": 0.9470372804958213,
+  "similarity": 0.7578583855068062,
+  "beam_top1_ok": 0.4475068081510001,
+  "rerank_ok": 0.4495257770682693,
+  "beam_top3_ok": 0.5688797070147432,
+  "beam_top5_ok": 0.6055498168842145,
+  "beam_top10_ok": 0.6371959808432717
+}

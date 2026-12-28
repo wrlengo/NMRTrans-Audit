@@ -1,0 +1,41 @@
+START avgbase1 2026年 12月 28日 星期一 23:40:11 CST
+Cross-attention position bias disabled: False
+Cross-attention position bias disabled: False
+Cross-attention position bias disabled: False
+Cross-attention position bias disabled: False
+Cross-attention position bias disabled: False
+Cross-attention position bias disabled: False
+BEAM_SUMMARY {"n": 21298, "decode": "beam", "beam_size": 10, "ckpt": "checkpoints/avg_base_e119_e139/avg.ckpt", "config": "configs/exp_c_h_formula_off_base_cont.yaml", "elapsed_s": 2965.503627061844, "valid_ratio": 0.9474129026199644, "similarity": 0.7578738415148527, "beam_top1_ok": 0.44684946943374965, "rerank_ok": 0.44900929664757255, "beam_top3_ok": 0.5681754155319748, "beam_top5_ok": 0.6039064700910883, "beam_top10_ok": 0.6355526340501455}
+END avgbase1 rc=0 dur=2988s 2026年 12月 29日 星期二 00:29:59 CST
+
+
+
+============ Job 1970642 Performance Details ============
+JobID: 1970642
+User: scx9kyg
+Nodes、GPU: paraai-n32-h-01-agent-12: 2
+Time Range: 2026-12-28 23:40:09 - 2026-12-29 00:30:01
+Running time: 0d0H49M52S
+GPU Util: 29.00 %
+GMem Util: 19.30 %
+GMemBW Util: 4.17 %
+Tensor Core Util: 0 %
+Tensor IMMA Util: N/A
+Tensor HMMA Util: N/A
+Tensor DFMA Util: N/A
+FP64 Util: 0 %
+FP32 Util: 0 %
+FP16 Util: 0 %
+GPCIE RX: 0 B/s
+GPCIE TX: 0 B/s
+GNVLINK: N/A
+GPU Power: 51.40 W
+GPU Temperature: 32.52 °C
+
+Additional Performance Data:
+--- flops performance(avg to single card) ---
+|- fp64: 0 TFlops
+|- fp32: 0 TFlops
+|- fp16: 0 TFlops
+|- tensor: 0 TFlops
+=========================================================

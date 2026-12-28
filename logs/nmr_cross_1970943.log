@@ -1,0 +1,41 @@
+START avgvia 2026年 12月 29日 星期二 00:57:32 CST
+Cross-attention position bias disabled: False
+Cross-attention position bias disabled: False
+Cross-attention position bias disabled: False
+Cross-attention position bias disabled: False
+Cross-attention position bias disabled: False
+Cross-attention position bias disabled: False
+DONE 21298 time 507.3
+END avgvia rc=0 dur=525s 2026年 12月 29日 星期二 01:06:17 CST
+
+
+
+============ Job 1970943 Performance Details ============
+JobID: 1970943
+User: scx9kyg
+Nodes、GPU: paraai-n32-h-01-agent-40: 3
+Time Range: 2026-12-29 00:57:32 - 2026-12-29 01:06:19
+Running time: 0d0H8M47S
+GPU Util: 51.89 %
+GMem Util: 6.25 %
+GMemBW Util: 11.44 %
+Tensor Core Util: 0 %
+Tensor IMMA Util: N/A
+Tensor HMMA Util: N/A
+Tensor DFMA Util: N/A
+FP64 Util: 0 %
+FP32 Util: 0 %
+FP16 Util: 0 %
+GPCIE RX: 0 B/s
+GPCIE TX: 0 B/s
+GNVLINK: N/A
+GPU Power: 160.64 W
+GPU Temperature: 41.33 °C
+
+Additional Performance Data:
+--- flops performance(avg to single card) ---
+|- fp64: 0 TFlops
+|- fp32: 0 TFlops
+|- fp16: 0 TFlops
+|- tensor: 0 TFlops
+=========================================================

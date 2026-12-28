@@ -1,0 +1,41 @@
+START avgbcc 2026年 12月 29日 星期二 00:56:58 CST
+Cross-attention position bias disabled: False
+Cross-attention position bias disabled: False
+Cross-attention position bias disabled: False
+Cross-attention position bias disabled: False
+Cross-attention position bias disabled: False
+Cross-attention position bias disabled: False
+DONE 21298 time 466.2
+END avgbcc rc=0 dur=482s 2026年 12月 29日 星期二 01:05:00 CST
+
+
+
+============ Job 1970942 Performance Details ============
+JobID: 1970942
+User: scx9kyg
+Nodes、GPU: paraai-n32-h-01-agent-247: 1
+Time Range: 2026-12-29 00:56:57 - 2026-12-29 01:05:01
+Running time: 0d0H8M4S
+GPU Util: 53.03 %
+GMem Util: 6.22 %
+GMemBW Util: 9.88 %
+Tensor Core Util: 0 %
+Tensor IMMA Util: N/A
+Tensor HMMA Util: N/A
+Tensor DFMA Util: N/A
+FP64 Util: 0 %
+FP32 Util: 0 %
+FP16 Util: 0 %
+GPCIE RX: 0 B/s
+GPCIE TX: 0 B/s
+GNVLINK: N/A
+GPU Power: 127.48 W
+GPU Temperature: 36.36 °C
+
+Additional Performance Data:
+--- flops performance(avg to single card) ---
+|- fp64: 0 TFlops
+|- fp32: 0 TFlops
+|- fp16: 0 TFlops
+|- tensor: 0 TFlops
+=========================================================

@@ -1,0 +1,15 @@
+{
+  "n": 21298,
+  "decode": "beam",
+  "beam_size": 10,
+  "ckpt": "checkpoints/avg_base_e119_bcc_e99/avg.ckpt",
+  "config": "configs/exp_c_h_formula_off_base_cont.yaml",
+  "elapsed_s": 2932.5789363384247,
+  "valid_ratio": 0.9473189970889285,
+  "similarity": 0.7587610007562906,
+  "beam_top1_ok": 0.4487275800544652,
+  "rerank_ok": 0.45126302939243124,
+  "beam_top3_ok": 0.5693022819044041,
+  "beam_top5_ok": 0.6044229505117852,
+  "beam_top10_ok": 0.6346135787397877
+}
