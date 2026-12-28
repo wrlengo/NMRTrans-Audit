@@ -8,15 +8,19 @@ metrics for the paper:
 
 > **A Reproducible Audit Protocol and Complementary Ensemble Value of Peak-Coupling Attention in NMR Structure Elucidation**
 
-The base backbone is the public NMRTrans implementation:
-<https://github.com/little1d/NMRTrans> (MIT License; see `LICENSE`). The files in `src/`
-are the modified/audit version used in the paper, including the corrected padding-mask
-semantics, VIA coupling block, beam candidate generation, cross-model scoring, and
-hierarchical reranking.
+- Paper PDF: [`paper/Audit_Protocol_Peak_Coupling_NMR.pdf`](paper/Audit_Protocol_Peak_Coupling_NMR.pdf)
+- Model checkpoints: <https://huggingface.co/wrlengo/NMRTrans-Audit>
+- Base backbone: <https://github.com/little1d/NMRTrans> (MIT License; see `LICENSE`)
+- Dataset: <https://huggingface.co/datasets/little1d/NMRTrans-Data>
+
+The files in `src/` are the modified/audit version used in the paper, including the
+corrected padding-mask semantics, VIA coupling block, beam candidate generation,
+cross-model scoring, and hierarchical reranking.
 
 ## Repository layout
 
 ```text
+paper/                       paper PDF (Audit_Protocol_Peak_Coupling_NMR.pdf)
 src/                         modified NMRTrans source + audit scripts
 configs/                     experiment YAML configurations
 jobs/                        Slurm job scripts used on the cluster
@@ -25,6 +29,20 @@ results/beam_rerank/         final beam rerank metrics (cross-scored and beam-sc
 results/beam10_summaries/    per-model beam=10 summary metrics
 figs/attn_sample.json        attention-audit sample used for Table 1 inset
 ```
+
+## Dataset
+
+The experiments use the structure-annotated NMR corpus released with NMRTrans
+(NMRSpec; data release `SA-MolNMR-SI-240K` / `little1d/NMRTrans-Data`,
+<https://huggingface.co/datasets/little1d/NMRTrans-Data>), with official splits of
+169,863 training, 21,279 validation and 21,298 test molecules. Each example contains a
+canonical SMILES, molecular formula, 1H NMR peak list and 13C NMR chemical shifts. A
+custom regex SMILES tokenizer yields a 73-token vocabulary; the training unknown-token
+rate is 0.18%. All runs use the corrected mask (`MASK_PADDING=true`).
+
+Checkpoints for the released legacy model, the repaired softmax control, the three
+ensemble members, and the best warm-start VIA model are hosted at
+<https://huggingface.co/wrlengo/NMRTrans-Audit>.
 
 ## Main results
 
